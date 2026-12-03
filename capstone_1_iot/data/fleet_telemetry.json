@@ -1,0 +1,16 @@
+[
+  {"node_id": "NODE-01", "location": "Block-A Pump", "bus_v": 24.1, "vds_peak_v": 48.0, "temp_c": 46.2, "status": "ok"},
+  {"node_id": "NODE-02", "location": "Block-B Chiller", "bus_v": 24.4, "vds_peak_v": 108.5, "temp_c": 94.8, "status": "critical_overvoltage"},
+  {"node_id": "NODE-03", "location": "Workshop Lathe", "bus_v": 23.9, "vds_peak_v": 52.3, "temp_c": 49.0, "status": "ok"},
+  {"node_id": "NODE-04", "location": "Hostel Booster", "bus_v": 11.2, "vds_peak_v": 31.0, "temp_c": 79.5, "status": "brownout_warning"},
+  {"node_id": "NODE-05", "location": "Admin HVAC-1", "bus_v": 24.0, "vds_peak_v": 91.4, "temp_c": 68.2, "status": "inductive_ringing"},
+  {"node_id": "NODE-06", "location": "Admin HVAC-2", "bus_v": 24.2, "vds_peak_v": 114.2, "temp_c": 71.0, "status": "voltage_spike"},
+  {"node_id": "NODE-07", "location": "Lab Exhaust-1", "bus_v": 23.7, "vds_peak_v": 58.1, "temp_c": 89.4, "status": "thermal_fault"},
+  {"node_id": "NODE-08", "location": "Lab Exhaust-2", "bus_v": 24.1, "vds_peak_v": 44.5, "temp_c": 51.3, "status": "ok"},
+  {"node_id": "NODE-09", "location": "Library AHU", "bus_v": 16.4, "vds_peak_v": 39.2, "temp_c": 86.7, "status": "brownout_and_thermal"},
+  {"node_id": "NODE-10", "location": "Cafeteria Vent", "bus_v": 24.3, "vds_peak_v": 87.9, "temp_c": 77.6, "status": "ringing_and_warm"},
+  {"node_id": "NODE-11", "location": "Solar Inverter Fan", "bus_v": 23.8, "vds_peak_v": 49.0, "temp_c": null, "status": "missing_temp"},
+  {"node_id": "NODE-12", "location": "Gate Barrier Motor", "bus_v": "NaN", "vds_peak_v": 55.0, "temp_c": 43.0, "status": "corrupt_bus_v"},
+  {"node_id": "NODE-13", "location": "Water Sump Pump", "bus_v": 24.0, "temp_c": 54.1, "status": "missing_vds_key"},
+  {"node_id": "NODE-14", "location": "Server Room Blower", "bus_v": 24.0, "vds_peak_v": 47.2, "temp_c": 42.8, "status": "ok"}
+]

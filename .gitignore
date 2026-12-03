@@ -1,0 +1,23 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+.venv/
+
+# Workshop secrets and local DB
+.env
+.env.local
+*.pyc
+*.pyo
+.pytest_cache/
+chroma_db/
+capstone_memory/
+out/
+*.jsonl
+
